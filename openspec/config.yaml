@@ -1,0 +1,17 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Go CLI/TUI, Julia scientific validation, Python research tooling, Common Lisp symbolic research, optional MATLAB parity, ffmpeg decoding.
+  Conventions: Prefer local-first workflows, accessibility-first terminal surfaces, and explicit separation between product heuristics and validation-grade computation.
+  Domain: Music analysis for DJs, curators, and breaking projects.
+
+rules:
+  proposal:
+    - Keep proposal sections concrete and implementation-oriented.
+    - Always state capability names explicitly.
+  design:
+    - Distinguish product-runtime ownership from scientific-validation ownership.
+    - Document accessibility constraints as system constraints, not UI-only concerns.
+  tasks:
+    - Group tasks by capability lane.
+    - Use checkboxes and keep each task focused enough to land independently.
